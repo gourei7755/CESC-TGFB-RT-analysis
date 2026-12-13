@@ -1,0 +1,88 @@
+[2026-12-13 12:41:42 UTC] === CONSORT-style patient accounting ===
+[2026-12-13 12:41:42 UTC]   294 with locked scores → exclude 13 with PFS_time≤0 → analytic 281; RT+ 168 (ev=48), RT− 74 (ev=17), RT unknown 39
+[2026-12-13 12:41:42 UTC] === Step 1a: z_TGFB x RT interaction ===
+[2026-12-13 12:41:42 UTC]   All known-RT | z_TGFB + RT + z_TGFB:RT + stage_adv + age | z_TGFB: HR=1.036 (0.661-1.624) p=0.8786 n=227 ev=59
+[2026-12-13 12:41:42 UTC]   All known-RT | z_TGFB + RT + z_TGFB:RT + stage_adv + age | rt_yes: HR=0.896 (0.475-1.691) p=0.7345 n=227 ev=59
+[2026-12-13 12:41:43 UTC]   All known-RT | z_TGFB + RT + z_TGFB:RT + stage_adv + age | z_TGFB_x_RT: HR=1.713 (0.960-3.057) p=0.06851 n=227 ev=59
+[2026-12-13 12:41:43 UTC]   All known-RT | z_TGFB + RT + z_TGFB:RT + stage_adv + age | stage_adv: HR=1.420 (0.791-2.549) p=0.2405 n=227 ev=59
+[2026-12-13 12:41:43 UTC]   All known-RT | z_TGFB + RT + z_TGFB:RT + stage_adv + age | age: HR=1.013 (0.992-1.033) p=0.2209 n=227 ev=59
+[2026-12-13 12:41:43 UTC]   All known-RT | z_TGFB + RT + z_TGFB:RT + age (no stage) | z_TGFB: HR=1.047 (0.664-1.649) p=0.844 n=242 ev=65
+[2026-12-13 12:41:43 UTC]   All known-RT | z_TGFB + RT + z_TGFB:RT + age (no stage) | rt_yes: HR=1.029 (0.578-1.832) p=0.922 n=242 ev=65
+[2026-12-13 12:41:43 UTC]   All known-RT | z_TGFB + RT + z_TGFB:RT + age (no stage) | z_TGFB_x_RT: HR=1.596 (0.905-2.813) p=0.106 n=242 ev=65
+[2026-12-13 12:41:43 UTC]   All known-RT | z_TGFB + RT + z_TGFB:RT + age (no stage) | age: HR=1.014 (0.996-1.032) p=0.1404 n=242 ev=65
+[2026-12-13 12:41:43 UTC] === Step 1b: RT+ TGF-β confounding by disease burden ===
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + stage_adv + age (baseline) | z_TGFB: HR=1.723 (1.208-2.457) p=0.00268 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + stage_adv + age (baseline) | stage_adv: HR=1.262 (0.677-2.352) p=0.4647 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + stage_adv + age (baseline) | age: HR=1.005 (0.983-1.029) p=0.6431 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   covariate figo_ord (FIGO ordinal): non-missing in RT+ = 83/168
+[2026-12-13 12:41:43 UTC]   covariate t_ord (T ordinal): non-missing in RT+ = 125/168
+[2026-12-13 12:41:43 UTC]   covariate n_ord (N ordinal): non-missing in RT+ = 91/168
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + age + figo_ord+t_ord+n_ord | z_TGFB: HR=1.760 (0.796-3.892) p=0.1628 n=58 ev=9
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + age + figo_ord+t_ord+n_ord | age: HR=0.970 (0.915-1.028) p=0.3007 n=58 ev=9
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + age + figo_ord+t_ord+n_ord | figo_ord: HR=0.163 (0.022-1.204) p=0.07537 n=58 ev=9
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + age + figo_ord+t_ord+n_ord | t_ord: HR=1.960 (0.514-7.477) p=0.3244 n=58 ev=9
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + age + figo_ord+t_ord+n_ord | n_ord: HR=1.730 (0.383-7.822) p=0.4763 n=58 ev=9
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + stage_adv + age + figo_ord+t_ord+n_ord | z_TGFB: HR=1.699 (0.766-3.768) p=0.1918 n=58 ev=9
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + stage_adv + age + figo_ord+t_ord+n_ord | stage_adv: HR=0.000 (0.000-NA) p=0.9963 n=58 ev=9
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + stage_adv + age + figo_ord+t_ord+n_ord | age: HR=0.971 (0.916-1.029) p=0.3218 n=58 ev=9
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + stage_adv + age + figo_ord+t_ord+n_ord | figo_ord: HR=0.241 (0.022-2.655) p=0.2449 n=58 ev=9
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + stage_adv + age + figo_ord+t_ord+n_ord | t_ord: HR=1.833 (0.445-7.555) p=0.4015 n=58 ev=9
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + stage_adv + age + figo_ord+t_ord+n_ord | n_ord: HR=1.819 (0.397-8.322) p=0.4408 n=58 ev=9
+[2026-12-13 12:41:43 UTC]   advanced-stage-only RT+ n=68 events=19
+[2026-12-13 12:41:43 UTC]   RT+ advanced-only | z_TGFB + age | z_TGFB: HR=1.567 (0.900-2.727) p=0.1122 n=68 ev=19
+[2026-12-13 12:41:43 UTC]   RT+ advanced-only | z_TGFB + age | age: HR=1.038 (1.001-1.076) p=0.0464 n=68 ev=19
+[2026-12-13 12:41:43 UTC]   skip figo_ord in [RT+ advanced-only | z_TGFB + age + figo_ord] — no variance
+[2026-12-13 12:41:43 UTC] CRT vs RT-alone flag: NOT AVAILABLE as a distinct field in locked clinical table (RADIATION_THERAPY is Yes/No only). Tumour size: NOT AVAILABLE. Finer burden used: Nature CLIN:clinStage ordinal and/or PATH T/N when present.
+[2026-12-13 12:41:43 UTC] === Step 2a: stromal content Cox (RT+) ===
+[2026-12-13 12:41:43 UTC]   RT+ univariable | CAF_core | CAF_core: HR=1.179 (0.907-1.532) p=0.2195 n=168 ev=48
+[2026-12-13 12:41:43 UTC]   RT+ | CAF_core + stage_adv + age | CAF_core: HR=1.162 (0.841-1.605) p=0.3618 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   RT+ | CAF_core + stage_adv + age | stage_adv: HR=1.174 (0.629-2.194) p=0.6143 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   RT+ | CAF_core + stage_adv + age | age: HR=1.004 (0.981-1.028) p=0.7245 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   RT+ univariable | CAF_broad | CAF_broad: HR=1.229 (0.922-1.640) p=0.16 n=168 ev=48
+[2026-12-13 12:41:43 UTC]   RT+ | CAF_broad + stage_adv + age | CAF_broad: HR=1.217 (0.842-1.758) p=0.2964 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   RT+ | CAF_broad + stage_adv + age | stage_adv: HR=1.176 (0.630-2.194) p=0.611 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   RT+ | CAF_broad + stage_adv + age | age: HR=1.004 (0.981-1.028) p=0.7177 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   RT+ univariable | Endo_score | Endo_score: HR=1.400 (0.901-2.176) p=0.1341 n=168 ev=48
+[2026-12-13 12:41:43 UTC]   RT+ | Endo_score + stage_adv + age | Endo_score: HR=1.464 (0.890-2.409) p=0.133 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   RT+ | Endo_score + stage_adv + age | stage_adv: HR=1.104 (0.594-2.051) p=0.7538 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   RT+ | Endo_score + stage_adv + age | age: HR=1.004 (0.981-1.028) p=0.7177 n=153 ev=42
+[2026-12-13 12:41:43 UTC] ESTIMATE / xCell / CIBERSORTx: not run (ESTIMATE R package not installed; no CIBERSORTx token). CAF_core / CAF_broad / Endo_score from marker mean-z used.
+[2026-12-13 12:41:43 UTC] === Step 2b: TGF-β HR before vs after CAF; mediation ===
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + stage_adv + age (BEFORE CAF) | z_TGFB: HR=1.723 (1.208-2.457) p=0.00268 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + stage_adv + age (BEFORE CAF) | stage_adv: HR=1.262 (0.677-2.352) p=0.4647 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + stage_adv + age (BEFORE CAF) | age: HR=1.005 (0.983-1.029) p=0.6431 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + CAF_core + stage_adv + age (AFTER CAF) | z_TGFB: HR=1.708 (1.196-2.438) p=0.003228 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + CAF_core + stage_adv + age (AFTER CAF) | CAF_core: HR=1.109 (0.782-1.572) p=0.5612 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + CAF_core + stage_adv + age (AFTER CAF) | stage_adv: HR=1.278 (0.684-2.388) p=0.4416 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + CAF_core + stage_adv + age (AFTER CAF) | age: HR=1.006 (0.983-1.030) p=0.6136 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + CAF_broad + stage_adv + age (AFTER CAF) | z_TGFB: HR=1.704 (1.195-2.429) p=0.003234 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + CAF_broad + stage_adv + age (AFTER CAF) | CAF_broad: HR=1.166 (0.788-1.725) p=0.4416 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + CAF_broad + stage_adv + age (AFTER CAF) | stage_adv: HR=1.290 (0.689-2.414) p=0.4267 n=153 ev=42
+[2026-12-13 12:41:43 UTC]   RT+ | z_TGFB + CAF_broad + stage_adv + age (AFTER CAF) | age: HR=1.006 (0.983-1.030) p=0.6055 n=153 ev=42
+[2026-12-13 12:42:00 UTC]   mediation CAF_core→z_TGFB→PFS: ACME=0.072 [0.012,0.184] ADE=0.102
+[2026-12-13 12:42:18 UTC]   mediation CAF_broad→z_TGFB→PFS: ACME=0.071 [0.010,0.175] ADE=0.120
+[2026-12-13 12:42:18 UTC] === Step 3a: EMT Cox ===
+[2026-12-13 12:42:18 UTC]   RT+ univariable | z_EMT | z_EMT: HR=1.365 (1.033-1.805) p=0.02892 n=168 ev=48
+[2026-12-13 12:42:18 UTC]   RT+ | z_EMT + stage_adv + age | z_EMT: HR=1.385 (1.015-1.891) p=0.03997 n=153 ev=42
+[2026-12-13 12:42:18 UTC]   RT+ | z_EMT + stage_adv + age | stage_adv: HR=1.193 (0.641-2.222) p=0.5772 n=153 ev=42
+[2026-12-13 12:42:18 UTC]   RT+ | z_EMT + stage_adv + age | age: HR=1.006 (0.982-1.031) p=0.6152 n=153 ev=42
+[2026-12-13 12:42:18 UTC]   RT− univariable | z_EMT | z_EMT: HR=1.237 (0.819-1.870) p=0.3119 n=74 ev=17
+[2026-12-13 12:42:18 UTC]   RT− | z_EMT + stage_adv + age | z_EMT: HR=1.247 (0.824-1.886) p=0.2965 n=74 ev=17
+[2026-12-13 12:42:18 UTC]   RT− | z_EMT + stage_adv + age | stage_adv: HR=3.525 (0.951-13.063) p=0.05944 n=74 ev=17
+[2026-12-13 12:42:18 UTC]   RT− | z_EMT + stage_adv + age | age: HR=1.036 (0.993-1.080) p=0.1004 n=74 ev=17
+[2026-12-13 12:42:18 UTC]   All known-RT univariable | z_EMT | z_EMT: HR=1.325 (1.053-1.666) p=0.01622 n=242 ev=65
+[2026-12-13 12:42:18 UTC]   All known-RT | z_EMT + stage_adv + age | z_EMT: HR=1.344 (1.051-1.718) p=0.01836 n=227 ev=59
+[2026-12-13 12:42:18 UTC]   All known-RT | z_EMT + stage_adv + age | stage_adv: HR=1.328 (0.772-2.283) p=0.3053 n=227 ev=59
+[2026-12-13 12:42:18 UTC]   All known-RT | z_EMT + stage_adv + age | age: HR=1.013 (0.992-1.035) p=0.214 n=227 ev=59
+[2026-12-13 12:42:18 UTC] === Step 3b: Hallmark-EMT ↔ CAF gene-overlap de-confounding ===
+[2026-12-13 12:42:22 UTC]   Hallmark EMT n=200; stromal/ECM overlap n=42 (21.0%); EMT_epi n=158
+[2026-12-13 12:42:22 UTC]   Spearman z_EMT vs CAF_core: ρ=0.779 p=1.768e-35 n=168
+[2026-12-13 12:42:22 UTC]   Spearman z_EMT vs CAF_broad: ρ=0.778 p=2.511e-35 n=168
+[2026-12-13 12:42:22 UTC]   Spearman EMT_full_rebuild vs CAF_core: ρ=0.714 p=1.762e-27 n=168
+[2026-12-13 12:42:22 UTC]   Spearman EMT_full_rebuild vs CAF_broad: ρ=0.708 p=6.937e-27 n=168
+[2026-12-13 12:42:22 UTC]   Spearman EMT_epi vs CAF_core: ρ=0.635 p=2.253e-20 n=168
+[2026-12-13 12:42:22 UTC]   Spearman EMT_epi vs CAF_broad: ρ=0.629 p=7.217e-20 n=168
+[2026-12-13 12:42:22 UTC]   RT+ | EMT_epi + stage_adv + age (sensitivity) | EMT_epi: HR=2.371 (1.037-5.424) p=0.0408 n=153 ev=42
+[2026-12-13 12:42:22 UTC]   RT+ | EMT_epi + stage_adv + age (sensitivity) | stage_adv: HR=1.226 (0.656-2.292) p=0.5223 n=153 ev=42
+[2026-12-13 12:42:22 UTC]   RT+ | EMT_epi + stage_adv + age (sensitivity) | age: HR=1.006 (0.983-1.031) p=0.5935 n=153 ev=42
+[2026-12-13 12:42:22 UTC]   HPV proxy vs molecular HPV concordance=0.233 n=176

@@ -1,0 +1,4 @@
+compartment,n_cells_scc_only,n_cells_all3,n_genes_published,n_genes_all3,n_shared,n_changed,n_genes_all3_noTGF,scc_repro_shared
+Endothelial,72,174,50,50,16,34,44,50
+CAF,235,600,50,50,25,25,34,49
+Epithelial,3239,4882,50,50,28,22,47,50

@@ -1,0 +1,4 @@
+score,hr,hr_low,hr_high,p,n,events,model,source
+CAF score (primary),1.162113029175129,0.8414191473973631,1.6050344192379216,0.3618091005544693,153,42,RT+ | CAF_core + stage_adv + age,results/reanalysis/tier3/step2_stromal_cox.csv
+CAF score (broad),1.2165703347184418,0.8420464409760143,1.757674288844955,0.296388526040921,153,42,RT+ | CAF_broad + stage_adv + age,results/reanalysis/tier3/step2_stromal_cox.csv
+Endothelial score,1.4643948156945197,0.8902749194654502,2.4087527676513503,0.1330364928560141,153,42,RT+ | Endo_score + stage_adv + age,results/reanalysis/tier3/step2_stromal_cox.csv

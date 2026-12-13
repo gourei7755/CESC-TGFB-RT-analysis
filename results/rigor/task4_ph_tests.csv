@@ -1,0 +1,13 @@
+model,term,ph_p,violate,n,note
+4.2 PH | z_TGFB,z_TGFB,0.015812581181084192,True,165,
+4.2 PH | z_TGFB,stage_advanced_bin,0.45460994177315517,False,165,
+4.2 PH | z_TGFB,AGE_perSD,0.150599675849128,False,165,
+4.2 PH | z_TGFB,histology_scc,0.33135814453258927,False,165,
+4.2 PH | Endo_response,Endo_response,0.7369091498420051,False,165,
+4.2 PH | Endo_response,stage_advanced_bin,0.49421158228912565,False,165,
+4.2 PH | Endo_response,AGE_perSD,0.18829398796050384,False,165,
+4.2 PH | Endo_response,histology_scc,0.4375801172733128,False,165,
+4.2 PH | CAF_response,CAF_response,0.5963953780724053,False,165,
+4.2 PH | CAF_response,stage_advanced_bin,0.4402091924239592,False,165,
+4.2 PH | CAF_response,AGE_perSD,0.16367163668378232,False,165,
+4.2 PH | CAF_response,histology_scc,0.45593275427736146,False,165,

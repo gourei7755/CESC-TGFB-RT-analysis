@@ -1,0 +1,19 @@
+# downloaded / rebuilt inputs
+data/
+*.h5ad
+*.parquet
+
+# scratch and logs
+__pycache__/
+*.pyc
+*.log
+.venv/
+results_check/
+
+# by-products of the analysis scripts that are not part of the paper's results
+results/rigor/figures/
+results/rigor/*_summary_zh.txt
+results/rigor/task*_TODO.md
+results/rigor/task4_case_judgment.txt
+results/reanalysis/tier3/figures/
+results/gsea/correlation_*.csv

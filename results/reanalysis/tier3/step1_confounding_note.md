@@ -1,0 +1,1 @@
+CRT vs RT-alone flag: NOT AVAILABLE as a distinct field in locked clinical table (RADIATION_THERAPY is Yes/No only). Tumour size: NOT AVAILABLE. Finer burden used: Nature CLIN:clinStage ordinal and/or PATH T/N when present.

@@ -1,0 +1,7 @@
+caf,component,est,lo,hi,n,scale,source
+CAF score (primary),Indirect (ACME),0.0724159977013378,0.0116109223569431,0.1844302043769361,168,Cox linear predictor (log-hazard),results/reanalysis/tier3/step2_mediation_tgfb.csv
+CAF score (primary),Direct (ADE),0.1018308338302208,-0.1827769686828901,0.3844988513519556,168,Cox linear predictor (log-hazard),results/reanalysis/tier3/step2_mediation_tgfb.csv
+CAF score (primary),Total,0.1742468315315586,,,168,Cox linear predictor (log-hazard),results/reanalysis/tier3/step2_mediation_tgfb.csv
+CAF score (broad),Indirect (ACME),0.0711893254077142,0.0101671598341658,0.1751317500112682,168,Cox linear predictor (log-hazard),results/reanalysis/tier3/step2_mediation_tgfb.csv
+CAF score (broad),Direct (ADE),0.1201473206517644,-0.1533428330408186,0.3871145759857121,168,Cox linear predictor (log-hazard),results/reanalysis/tier3/step2_mediation_tgfb.csv
+CAF score (broad),Total,0.1913366460594786,,,168,Cox linear predictor (log-hazard),results/reanalysis/tier3/step2_mediation_tgfb.csv

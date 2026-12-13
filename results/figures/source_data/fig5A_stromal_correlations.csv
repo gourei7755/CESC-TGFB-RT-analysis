@@ -1,0 +1,8 @@
+score,target,rho,p,n,source
+CAF score (primary),z_TGFB,0.203769974843213,0.008065931717858,168,results/reanalysis/step5_stromal_correlations.csv
+CAF score (primary),z_EMT,0.7781874965200622,2.3091735232189372e-35,168,results/reanalysis/step5_stromal_correlations.csv
+CAF score (broad),z_TGFB,0.1617930664453004,0.036149150326072,168,results/reanalysis/step5_stromal_correlations.csv
+CAF score (broad),z_EMT,0.779015089010483,1.7580613050250467e-35,168,results/reanalysis/step5_stromal_correlations.csv
+Endothelial score,z_TGFB,0.004125308132678,0.9576752439907652,168,results/reanalysis/step5_stromal_correlations.csv
+Endothelial score,z_EMT,0.4749950648154241,7.749193994706776e-11,168,results/reanalysis/step5_stromal_correlations.csv
+CAF score (primary),EMT excluding shared CAF/ECM genes,0.6353126376157239,2.253146329431242e-20,168,results/reanalysis/tier3/step3b_emt_caf_correlations.csv

@@ -1,0 +1,4 @@
+compartment,n_cells_scc_only,n_cells_all3,n_high_all3,n_low_all3,n_shared_with_scc_only,n_hallmark_genes_all3,n_all3_noTGF,n_scc_only_noTGF,n_scc_only
+Endothelial,72,174,58,58,16,6,44,46,50
+CAF,235,600,200,200,25,16,34,45,50
+Epithelial,3239,4882,1628,1627,28,3,47,44,50

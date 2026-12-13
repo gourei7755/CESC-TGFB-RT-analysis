@@ -1,0 +1,16 @@
+set,compartment,sample,n_cells,n_high,n_low,n_mid
+SCC_only,Endothelial,SCC_4,60,20,24,16
+SCC_only,Endothelial,SCC_5,12,4,0,8
+SCC_only,CAF,SCC_4,123,25,61,37
+SCC_only,CAF,SCC_5,112,54,18,40
+SCC_only,Epithelial,SCC_4,647,43,437,167
+SCC_only,Epithelial,SCC_5,2592,1037,643,912
+All3,Endothelial,ADC_6,102,37,19,46
+All3,Endothelial,SCC_4,60,17,37,6
+All3,Endothelial,SCC_5,12,4,2,6
+All3,CAF,ADC_6,365,108,127,130
+All3,CAF,SCC_4,123,29,59,35
+All3,CAF,SCC_5,112,63,14,35
+All3,Epithelial,ADC_6,1643,217,932,494
+All3,Epithelial,SCC_4,647,88,315,244
+All3,Epithelial,SCC_5,2592,1323,380,889

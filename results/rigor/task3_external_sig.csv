@@ -1,0 +1,16 @@
+block,score,hr,hr_low,hr_high,p,n,events,rho_zTGFB,note,model,term
+3.1_leave_TGF,Endo_response_leaveTGF,1.2961342221766046,0.9620215554919387,1.7462851142023386,0.08811986212472842,168,48.0,0.1931732477563892,from Endo_response_noTGF; Spearman ρ vs z_TGFB=0.193 (p=0.0121),3.1 RT+ uni | Endo_response_leaveTGF,Endo_response_leaveTGF
+3.1_leave_TGF,Endo_response_leaveTGF,1.3468263305554875,1.009278063873056,1.797266015786222,0.043103905862631416,165,48.0,0.1931732477563892,from Endo_response_noTGF; Spearman ρ vs z_TGFB=0.193 (p=0.0121),3.1 RT+ MV | Endo_response_leaveTGF,Endo_response_leaveTGF
+3.1_leave_TGF_paired_full,Endo_response,1.3622789160131403,1.0206462567065522,1.8182635098298334,0.03584409587711078,165,48.0,,paired full response (with TGF genes),3.1 RT+ MV | Endo_response (paired full),Endo_response
+3.1_leave_TGF,CAF_response_leaveTGF,1.2789059184020135,0.957421928425094,1.7083380895757938,0.09583241561072607,168,48.0,0.34382798224345906,from CAF_response_noTGF; Spearman ρ vs z_TGFB=0.344 (p=5.04e-06),3.1 RT+ uni | CAF_response_leaveTGF,CAF_response_leaveTGF
+3.1_leave_TGF,CAF_response_leaveTGF,1.2638573593157698,0.9422428624129787,1.6952481026027972,0.1180765498616438,165,48.0,0.34382798224345906,from CAF_response_noTGF; Spearman ρ vs z_TGFB=0.344 (p=5.04e-06),3.1 RT+ MV | CAF_response_leaveTGF,CAF_response_leaveTGF
+3.1_leave_TGF_paired_full,CAF_response,1.284260744653179,0.9618912784180389,1.7146695237425156,0.0897920683602069,165,48.0,,paired full response (with TGF genes),3.1 RT+ MV | CAF_response (paired full),CAF_response
+3.2_pan_FTBRS,pan_FTBRS,1.2538967999067088,0.9514615592093804,1.6524652726093907,0.10813196880569481,168,48.0,,; genes_present=28/28; scoring=ssGSEA_NES_on_EXPR_FULL,3.2 RT+ uni | pan_FTBRS,pan_FTBRS
+3.2_pan_FTBRS,pan_FTBRS,1.3103420822147098,0.9864870039089804,1.7405159577562994,0.062036343098321345,165,48.0,,; genes_present=28/28; scoring=ssGSEA_NES_on_EXPR_FULL,3.2 RT+ MV | pan_FTBRS,pan_FTBRS
+3.2_pan_FTBRS,stage_advanced_bin,1.645988334654104,0.881581043287482,3.0732031030457403,0.11774194001774553,165,48.0,,; genes_present=28/28; scoring=ssGSEA_NES_on_EXPR_FULL,3.2 RT+ MV | pan_FTBRS,stage_advanced_bin
+3.2_pan_FTBRS,AGE_perSD,1.0735961532229474,0.7931362416522417,1.4532291423400658,0.6457329726944523,165,48.0,,; genes_present=28/28; scoring=ssGSEA_NES_on_EXPR_FULL,3.2 RT+ MV | pan_FTBRS,AGE_perSD
+3.2_pan_FTBRS,histology_scc,0.41149012753521225,0.20342840770432252,0.8323524082489655,0.01349273306011972,165,48.0,,; genes_present=28/28; scoring=ssGSEA_NES_on_EXPR_FULL,3.2 RT+ MV | pan_FTBRS,histology_scc
+3.2_correlation,pan_FTBRS_vs_z_TGFB,,,,0.003068185894985653,168,,0.22713491023025803,Spearman ρ=0.227; scoring=ssGSEA_NES_on_EXPR_FULL,Spearman,rho
+3.2_correlation,pan_FTBRS_vs_Endo_response,,,,2.554166747396048e-32,168,,0.7556273758484723,Spearman ρ=0.756,Spearman,rho
+3.2_correlation,pan_FTBRS_vs_CAF_response,,,,2.782102406074757e-17,168,,0.5922398651555723,Spearman ρ=0.592,Spearman,rho
+3.2_Tauriello,Tauriello_FTBRS,,,,,0,0.0,,SKIPPED — original gene table not retrieved; pan-F-TBRS only,skipped,Tauriello_FTBRS
