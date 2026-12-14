@@ -402,8 +402,7 @@ def hr_axis_note(ax, y):
 
 # ---------------------------------------------------------------- Figure 5 (2 panels)
 fig, axs = plt.subplots(1, 2, figsize=(14.5, 5.8), gridspec_kw={"wspace": 0.75, "width_ratios": [1, 1.05]}); fig.subplots_adjust(top=0.80)
-fig.text(0.0, 1.06, "Figure 5", fontsize=15, fontweight="bold", ha="left", va="top")
-fig.text(0.0, 1.0, "Is the TGF-β score only a marker of how much fibroblast tissue a tumor contains?", fontsize=12, ha="left", va="top")
+fig.text(0.0, 0.985, "Figure 5", fontsize=15, fontweight="bold", ha="left", va="top")   # descriptive title removed (JRR: title goes in the legend only)
 ax = axs[0]; labs = ["CAF score (primary)", "CAF score (broad)", "Endothelial score"]; y = np.arange(3)[::-1]; out5a = []
 for t, col, dy, nm in [("z_TGFB", C["TGFB"], 0.18, "TGF-β score"), ("z_EMT", C["EMT"], -0.18, "EMT score")]:
     for yy, l in zip(y, labs):
@@ -466,8 +465,7 @@ for s in ["Endo_response", "Endo_abundance", "CAF_response", "CAF_abundance"]:  
     assert abs(f6b.loc[s, "rho"] - cx.loc[s, "rho_TGFb_score"]) < 1e-12
     a = f6c[(f6c.score == s) & (f6c.model.str.startswith("adjusted"))].iloc[0]; assert abs(a.hr - cx.loc[s, "mv_hr"]) < 1e-12
 fig = plt.figure(figsize=(14, 11.5)); gs = fig.add_gridspec(2, 2, height_ratios=[1.0, 0.9], hspace=0.30, wspace=0.62, top=0.93, bottom=0.10)
-fig.text(0.0, 0.995, "Figure 6", fontsize=15, fontweight="bold", ha="left", va="top")
-fig.text(0.0, 0.965, "Two ways to measure a cell type in bulk tumors, and how each relates to the TGF-β score and to PFS", fontsize=12, ha="left", va="top")
+fig.text(0.0, 0.975, "Figure 6", fontsize=15, fontweight="bold", ha="left", va="top")   # descriptive title removed (JRR: title goes in the legend only)
 ax = fig.add_subplot(gs[0, :]); ax.set_xlim(0, 100); ax.set_ylim(0, 42); ax.axis("off"); ax.text(-1.5, 42.5, "A", fontsize=14, fontweight="bold", ha="right", va="top")
 def box(x0, y0, w, h, title, body, fc, fs=11.0):
     ax.add_patch(FancyBboxPatch((x0, y0), w, h, boxstyle="round,pad=0.3,rounding_size=1.2", fc=fc, ec="#555555", lw=1))
@@ -505,6 +503,7 @@ ax.axvline(1, color="#999999", ls="--", lw=1); ax.set_yticks(ypos); ax.set_ytick
 ax.set_xlabel("Hazard ratio for PFS per 1 SD (1 = no association)\nAdjusted for stage + age + histology (model set iii); RT+, n = 165, 48 events")
 assert cx.loc["Endo_response", "mv_p"] < 0.05 <= cx.loc["Endo_abundance", "mv_p"] and cx.loc["CAF_response", "mv_p"] < 0.05 and cx.loc["CAF_abundance", "mv_p"] < 0.05
 ptitle(ax, "C", "Association of each score with PFS", "Endothelium: only the response score is significant; fibroblasts: both")
+_tk = [t for t in ax.texts if t.get_text().startswith("Endothelium: only")][0]; _tk.set_position((0.5, 1.04))   # lift the italic takeaway clear of the "higher score → shorter PFS" label
 ax.text(0.0, -0.27, "n = 165 of 168: 3 RT+ patients had no GDC clinical stage (none had a PFS event).\nStage here is GDC clinical stage, so n differs from Figure 5B (model set i, n = 153).", transform=ax.transAxes, fontsize=8.5, color="#555555", ha="left", va="top")
 hr_axis_note(ax, 3.75)
 pd.DataFrame(o6b).to_csv(SD / "fig6B_r3_rho.csv", index=False); pd.DataFrame(o6c).to_csv(SD / "fig6C_r3_adjusted_cox.csv", index=False)
